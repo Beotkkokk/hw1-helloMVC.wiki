@@ -124,7 +124,6 @@
      </body>
      ```
 
-     ![](E:\Web Frame Programming\hw1\회원가입 성공.PNG)
      
      
 
@@ -191,7 +190,6 @@
      </body>
      ```
 
-     ![](E:\Web Frame Programming\hw1\로그인 성공.PNG)
      
      
 
@@ -208,5 +206,4 @@
      </body>
      ```
 
-     ![](E:\Web Frame Programming\hw1\로그인 실패.PNG)
 
